@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jewelry Shop 💎</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at center, #ffe6f2, #ffb3d9);
+      color: #333;
+    }
+
+    header {
+      background-color: #ff66a3;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffe6f2;
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .search-bar input {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 20px;
+      outline: none;
+    }
+
+    .cart {
+      font-size: 1.5em;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    
+    .products {
+      padding: 50px 5%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product h3 {
+      color: #ff3385;
+      margin-bottom: 10px;
+    }
+
+    .product p {
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .product button {
+      background-color: #ff66a3;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .product button:hover {
+      background-color: #ff3385;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #ff66a3;
+      color: white;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">💎 Jewelry Shop</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="search-bar">
+      <input type="text" placeholder="Search...">
+      <div class="cart">🛒</div>
+    </div>
+  </header>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://i.imgur.com/8KhW2tP.jpg" alt="Gold Necklace">
+      <h3>Gold Necklace</h3>
+      <p>Beautiful handcrafted gold necklace.</p>
+      <button>🛒 Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/Ta3UoIH.jpg" alt="Diamond Ring">
+      <h3>Diamond Ring</h3>
+      <p>Elegant diamond ring with pure shine.</p>
+      <button>🛒 Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/0y8Ftya.jpg" alt="Silver Earrings">
+      <h3>Silver Earrings</h3>
+      <p>Classic silver earrings with modern style.</p>
+      <button>🛒 Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://i.imgur.com/n2crElV.jpg" alt="Bracelet">
+      <h3>Luxury Bracelet</h3>
+      <p>Stylish bracelet with premium materials.</p>
+      <button>🛒 Add to Cart</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Jewelry Shop | Designed by Ishimwe Heritier
+  </footer>
+</body>
+</html>
